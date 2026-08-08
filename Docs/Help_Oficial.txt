@@ -1,0 +1,57 @@
+--------------------------------
+Pcb
+--------------------------------
+Working with a Board Shape Object on a PCB in Altium Designer
+https://www.altium.com/ru/documentation/altium-designer/pcb-obj-boardshapeboard-shape-ad/?version=21
+
+Подробнее о конструировании плат_AD
+https://www.altium.com/ru/documentation/altium-designer/laying-out-your-pcb-overview?version=19.0
+
+Размещение и редактирование объектов на плате_AD
+https://www.altium.com/ru/documentation/altium-designer/pcb-placement-editing-techniques?version=19.0
+
+Unable to move component even with Online clearance rule disabled
+https://www.altium.com/ru/documentation/knowledge-base/altium-designer/unable-to-move-component-even-with-online-clearance-rule-disabled
+
+--------------------------------
+Lib
+--------------------------------
+Концепция моделей, компонентов и библиотек_AD
+https://www.altium.com/ru/documentation/altium-designer/understanding-file-based-models-components-libraries?version=18.1
+
+--------------------------------
+Sch
+--------------------------------
+Подробнее о схемах_AD
+https://www.altium.com/ru/documentation/altium-designer/capturing-your-design-idea-as-a-schematic-overview
+
+Размещение и редактирование объектов на схеме_AD
+https://www.altium.com/ru/documentation/altium-designer/schematic-placement-editing-techniques
+
+Многолистовые и многоканальные проекты_AD
+https://www.altium.com/ru/documentation/altium-designer/multi-sheet-multi-channel-design?version=20.2
+
+Создание связности_AD
+https://www.altium.com/ru/documentation/altium-designer/creating-circuit-connectivity-schematics?version=18.1
+
+Завершение схемы_AD
+https://www.altium.com/ru/documentation/altium-designer/finalizing-the-schematic
+
+--------------------------------
+Sch <-> Pcb
+--------------------------------
+Работа между схемой и платой_AD
+https://www.altium.com/ru/documentation/altium-designer/managing-design-changes-between-schematic-pcb-overview?version=19.1
+https://www.altium.com/ru/documentation/altium-designer/managing-design-changes-between-schematic-pcb-overview
+
+Управление передачей соединений из схемы в плату
+https://resources.altium.com/ru/p/managing-net-connection-order-schematic-layout
+
+
+--------------------------------
+Full Overview
+--------------------------------
+От идеи до изготовления – процесс проектирования печатных плат в Altium Designer
+https://www.altium.com/ru/documentation/altium-designer/tutorial-complete-design-walkthrough?version=19.0
+
+--------------------------------

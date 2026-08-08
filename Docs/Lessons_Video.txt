@@ -1,0 +1,39 @@
+
+*****************************************************
+Videos:
+*****************************************************
+Хороший урок продвинутой трассировки
+Skat Pro
+https://www.youtube.com/watch?v=vZhALPFB9hw
+
+Егор. Самая база - простой, начало.
+https://www.youtube.com/watch?v=4M3_BroRsGQ
+
+Сабунин. Средний, некоторые интересные приёмы, работа с панелями при разводке
+https://www.youtube.com/watch?v=48pDyDxwAD0
+
+Сабунин. Хороший урок по размещению компонентов: панели, некоторые интересные приёмы
+Altium Designer. Размещение компонентов на плате.
+Aleksey Sabunin
+https://www.youtube.com/watch?v=rs8O3QY3hKg
+
+
+Altium Designer. Размещение компонентов на печатной плате (Урок 13)
+Skat Pro
+https://www.youtube.com/watch?v=PRQXfckHMCA
+
+Редактирование схемы, многолистовые, межлистовые.
+Altium Designer. Соединение символов компонентов на схеме (Урок 5)
+ Skat Pro
+https://www.youtube.com/watch?v=oAPv_O0qmFI
+
+--------------------------------
+The best ARTS!
+UKR
+Ask Engineer
+
+Altium Designer - Урок 3. Дизайн проєктів, варіанти і типи електричних з'єднань компонентів
+
+https://www.youtube.com/watch?v=YfUOrMxdPGc
+https://www.youtube.com/watch?v=YfUOrMxdPGc
+--------------------------------
