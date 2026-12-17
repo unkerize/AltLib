@@ -1,0 +1,17 @@
+# Текстовые файлы всегда CRLF
+* text=auto eol=crlf
+
+# Бинарные файлы Altium, Excel и картинки
+*.PcbLib binary
+*.SchLib binary
+*.IntLib binary
+*.xls binary
+*.xlsx binary
+*.PNG binary
+*.png binary
+*.pdf binary
+*.zip binary
+*.STEP binary
+*.stp binary
+*.SLDPRT binary
+*.SLDASM binary

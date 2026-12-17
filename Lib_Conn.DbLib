@@ -1,0 +1,64 @@
+[OutputDatabaseLinkFile]
+Version=1.1
+[DatabaseLinks]
+ConnectionString=Provider=MICROSOFT.ACE.OLEDB.12.0;Data Source=D:\Kmr\Projects\Lib\Altium_IPC_Lib\Lib_Altium_Conn.xls;Extended Properties="Excel 8.0;HDR=Yes;IMEX=1"
+AddMode=3
+RemoveMode=1
+UpdateMode=2
+ViewMode=1
+LeftQuote=[
+RightQuote=]
+QuoteTableNames=1
+UseTableSchemaName=0
+DefaultColumnType=VARCHAR(255)
+LibraryDatabaseType=Microsoft Excel
+LibraryDatabasePath=D:\Kmr\Projects\Lib\Altium_IPC_Lib\Lib_Altium_Conn.xls
+DatabasePathRelative=0
+TopPanelCollapsed=0
+LibrarySearchPath=
+OrcadMultiValueDelimiter=,
+SearchSubDirectories=0
+SchemaName=
+LastFocusedTable=Pin_Header_PLS$
+[Table1]
+SchemaName=
+TableName=NXW$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Part Number0=87|Comment0=72|Description0=168|Library Ref0=77|Footprint Ref0=92|Library Path0=118|Footprint Path0=217|Value0=56|Notes0=53|Case0=56|Manufacturer0=93|MPN0=47|LifeCycle0=67|ComponentLink1Description0=170|ComponentLink1URL0=131|HelpURL0=67|Supplier 10=75|Supplier Link 10=99|Supplier Part Number 10=142
+[Table2]
+SchemaName=
+TableName=Pin_Header_PLS$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=Description0=Up
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Part Number0=87|Description0=240|Library Ref0=77|Footprint Ref0=92|Library Path0=118|Footprint Path0=209|Comment0=72|Value0=52|Notes0=53|Case0=47|Manufacturer0=93|MPN0=47|LifeCycle0=67|ComponentLink1Description0=170|ComponentLink1URL0=131|HelpURL0=67|Supplier 10=75|Supplier Link 10=99|Supplier Part Number 10=142
+[FieldMap1]
+Options=FieldName=NXW$.Part Number|TableNameOnly=NXW$|FieldNameOnly=Part Number|FieldType=0|ParameterName=Part Number|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap2]
+Options=FieldName=NXW$.Description|TableNameOnly=NXW$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap3]
+Options=FieldName=NXW$.Library Ref|TableNameOnly=NXW$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap4]
+Options=FieldName=NXW$.Footprint Ref|TableNameOnly=NXW$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap5]
+Options=FieldName=NXW$.Library Path|TableNameOnly=NXW$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap6]
+Options=FieldName=NXW$.Footprint Path|TableNameOnly=NXW$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap7]
+Options=FieldName=Pin_Header_PLS$.Part Number|TableNameOnly=Pin_Header_PLS$|FieldNameOnly=Part Number|FieldType=0|ParameterName=Part Number|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap8]
+Options=FieldName=Pin_Header_PLS$.Description|TableNameOnly=Pin_Header_PLS$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap9]
+Options=FieldName=Pin_Header_PLS$.Library Ref|TableNameOnly=Pin_Header_PLS$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap10]
+Options=FieldName=Pin_Header_PLS$.Footprint Ref|TableNameOnly=Pin_Header_PLS$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap11]
+Options=FieldName=Pin_Header_PLS$.Library Path|TableNameOnly=Pin_Header_PLS$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap12]
+Options=FieldName=Pin_Header_PLS$.Footprint Path|TableNameOnly=Pin_Header_PLS$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
